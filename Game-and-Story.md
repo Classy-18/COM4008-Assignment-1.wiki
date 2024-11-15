@@ -1,12 +1,12 @@
 Potential Titles:
 
-Champion of Realms
-Elemental Ascendance
-Knight’s Redemption
-Kingdom of the Forsaken
-The Knight’s Lament
-Emberblade
-The Elemental Crusade
+Champion of Realms,
+Elemental Ascendance,
+Knight’s Redemption,
+Kingdom of the Forsaken,
+The Knight’s Lament,
+Emberblade,
+The Elemental Crusade,
 
 
 
